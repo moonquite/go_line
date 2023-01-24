@@ -1,7 +1,6 @@
 import cv2
 import numpy as np
 
-
 def nothing(*arg):
     pass
 
@@ -22,7 +21,7 @@ cv2.createTrackbar('dil2', 'settings', 0, 30, nothing)
 cv2.createTrackbar('er2', 'settings', 0, 30, nothing)
 
 while True:
-    img = cv2.imread('line.png')
+    img = cv2.imread('2.png')
     h,w,_=img.shape
     img=cv2.resize(img,(w,h))
     hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV )
